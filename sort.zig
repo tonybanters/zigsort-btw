@@ -27,6 +27,7 @@ pub fn main(init: std.process.Init) !void {
 
     while (try input.takeDelimiter('\n')) |line| {
         const owned = try init.gpa.dupe(u8, line);
+        errdefer init.gpa.free(owned);
         try lines.append(init.gpa, owned);
     }
 
