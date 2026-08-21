@@ -1,0 +1,6 @@
+gentoo
+nixos
+arch
+debian
+fedora
+guix
